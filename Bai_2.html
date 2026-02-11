@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Bài tập</title>
+</head>
+<body>
+<h3>Chuyển đổi &deg;C sang &deg;F</h3>
+<input type="number" id="C">
+<button type="button" onclick="chuyenDoi()">Chuyển đổi</button><br>
+<p id="ketQua"></p>
+
+<script>
+    function chuyenDoi() {
+        let C = document.getElementById('C').value;
+        let F = C*9/5+32;
+        document.getElementById('ketQua').innerHTML = "Kết quả: " + F;
+    }
+</script>
+</body>
+</html>
